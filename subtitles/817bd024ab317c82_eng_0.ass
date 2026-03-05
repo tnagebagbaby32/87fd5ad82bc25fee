@@ -1,0 +1,503 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:20.47,0:00:21.27,Default,,0,0,0,,Not a monkey!
+Dialogue: 0,0:00:56.31,0:00:57.47,Default,,0,0,0,,Bejappers!
+Dialogue: 0,0:00:58.45,0:01:00.29,Default,,0,0,0,,The land of Udrogoth!
+Dialogue: 0,0:01:00.78,0:01:03.25,Default,,0,0,0,,Destination for many\Na strange traveler...
+Dialogue: 0,0:01:03.33,0:01:07.46,Default,,0,0,0,,...but none so strange\Nas the mysterious Nomads...
+Dialogue: 0,0:01:07.54,0:01:10.70,Default,,0,0,0,,... traders in many necessities,\Nsuch as fish cakes...
+Dialogue: 0,0:01:11.08,0:01:12.47,Default,,0,0,0,,... cheese coats...
+Dialogue: 0,0:01:12.99,0:01:14.76,Default,,0,0,0,,... and toad accessories.
+Dialogue: 0,0:01:15.57,0:01:19.33,Default,,0,0,0,,But aside from the items they sell,\Nthe Nomads are known for one thing...
+Dialogue: 0,0:01:19.61,0:01:22.15,Default,,0,0,0,,being extremely touchy.
+Dialogue: 0,0:01:22.62,0:01:23.81,Default,,0,0,0,,Are these fish cakes fresh?
+Dialogue: 0,0:01:24.16,0:01:26.70,Default,,0,0,0,,You dare question the\Nfreshness of our wares?
+Dialogue: 0,0:01:26.78,0:01:28.14,Default,,0,0,0,,Insolent pig!
+Dialogue: 0,0:01:28.23,0:01:30.22,Default,,0,0,0,,We put a curse upon your land!
+Dialogue: 0,0:01:30.44,0:01:32.83,Default,,0,0,0,,The sun will grow hotter, by and by
+Dialogue: 0,0:01:32.91,0:01:34.73,Default,,0,0,0,,and burn this land to ash.
+Dialogue: 0,0:01:34.81,0:01:39.19,Default,,0,0,0,,'Til the Star of Night in a\Ndaytime sky is seen to brightly flash.
+Dialogue: 0,0:01:40.13,0:01:41.91,Default,,0,0,0,,Neener-neener-neener!
+Dialogue: 0,0:01:42.08,0:01:43.90,Default,,0,0,0,,Nice going, Dave!
+Dialogue: 0,0:01:46.32,0:01:47.28,Default,,0,0,0,,Bejabbers.
+Dialogue: 0,0:01:48.46,0:01:49.35,Default,,0,0,0,,Good curse!
+Dialogue: 0,0:01:49.43,0:01:50.55,Default,,0,0,0,,Yeah, we rock!
+Dialogue: 0,0:01:52.06,0:01:55.93,Default,,0,0,0,,And yea, the Nomads' curse\Nbears bitter fruit for Udrogoth,
+Dialogue: 0,0:01:56.01,0:01:58.34,Default,,0,0,0,,as the land grows\Nhotter by the moment.
+Dialogue: 0,0:02:00.42,0:02:01.55,Default,,0,0,0,,You ninny!
+Dialogue: 0,0:02:01.64,0:02:04.18,Default,,0,0,0,,I can't believe you insulted a Nomad.
+Dialogue: 0,0:02:04.58,0:02:08.35,Default,,0,0,0,,Why not just pour honey on your\Nhead and stick it in a bear's mouth?
+Dialogue: 0,0:02:08.50,0:02:09.41,Default,,0,0,0,,What're we gonna do?
+Dialogue: 0,0:02:09.49,0:02:12.52,Default,,0,0,0,,That Nomad said it's gonna get hotter\Nuntil a star shines in the daytime!
+Dialogue: 0,0:02:12.71,0:02:13.62,Default,,0,0,0,,Not a star...
+Dialogue: 0,0:02:13.70,0:02:15.13,Default,,0,0,0,,...the Star of Night!
+Dialogue: 0,0:02:15.43,0:02:16.55,Default,,0,0,0,,It's a magic gemstone,
+Dialogue: 0,0:02:16.63,0:02:19.05,Default,,0,0,0,,the only thing that can\Nbreak the curse and save Udrogoth.
+Dialogue: 0,0:02:19.27,0:02:20.40,Default,,0,0,0,,Well, better go find it.
+Dialogue: 0,0:02:20.48,0:02:23.42,Default,,0,0,0,,It can be found in the Cave of Peril.
+Dialogue: 0,0:02:23.49,0:02:24.72,Default,,0,0,0,,Good luck to whoever goes!
+Dialogue: 0,0:02:24.80,0:02:26.72,Default,,0,0,0,,You're going!\N This is your fault!
+Dialogue: 0,0:02:26.80,0:02:27.23,Default,,0,0,0,,But...
+Dialogue: 0,0:02:27.31,0:02:28.25,Default,,0,0,0,,the Cave of Peril!
+Dialogue: 0,0:02:28.46,0:02:29.55,Default,,0,0,0,,It's probably guarded by ogres...
+Dialogue: 0,0:02:29.62,0:02:30.29,Default,,0,0,0,,or trolls...
+Dialogue: 0,0:02:30.37,0:02:31.20,Default,,0,0,0,,-or...\N-...dragons!
+Dialogue: 0,0:02:31.28,0:02:32.19,Default,,0,0,0,,-Eep!\N-Dave!
+Dialogue: 0,0:02:32.27,0:02:34.54,Default,,0,0,0,,Do you realize what\Nheat does to my hair?
+Dialogue: 0,0:02:34.62,0:02:37.27,Default,,0,0,0,,If it gets like one degree hotter,\Nit's gonna...
+Dialogue: 0,0:02:37.99,0:02:38.61,Default,,0,0,0,,Aah!
+Dialogue: 0,0:02:42.56,0:02:44.58,Default,,0,0,0,,Don't mess with the Princess.
+Dialogue: 0,0:02:47.00,0:02:48.27,Default,,0,0,0,,Can I come with you, Dave?
+Dialogue: 0,0:02:48.48,0:02:48.93,Default,,0,0,0,,Sure.
+Dialogue: 0,0:02:49.01,0:02:50.23,Default,,0,0,0,,Now grab my hair and start pulling.
+Dialogue: 0,0:02:51.69,0:02:52.76,Default,,0,0,0,,Oh, wrong head.
+Dialogue: 0,0:02:53.29,0:02:54.13,Default,,0,0,0,,Nope.
+Dialogue: 0,0:02:54.97,0:02:55.54,Default,,0,0,0,,No.
+Dialogue: 0,0:02:55.72,0:02:57.64,Default,,0,0,0,,Ooh, Dave, found your inner-child.
+Dialogue: 0,0:02:58.91,0:03:02.34,Default,,0,0,0,,While Candy and Oswidge remain behind\Nto deal with Udrogoth's heat-wave,
+Dialogue: 0,0:03:02.52,0:03:04.37,Default,,0,0,0,,Dave, Fang and Faffy\Nset out for the...
+Dialogue: 0,0:03:04.46,0:03:08.42,Default,,0,0,0,,Cave of Peril, having many\Nexciting adventures along the way!
+Dialogue: 0,0:03:09.25,0:03:10.63,Default,,0,0,0,,Here are some slides from our trip.
+Dialogue: 0,0:03:11.41,0:03:12.70,Default,,0,0,0,,Fighting monster.
+Dialogue: 0,0:03:12.78,0:03:14.04,Default,,0,0,0,,Fighting monster.
+Dialogue: 0,0:03:14.12,0:03:15.31,Default,,0,0,0,,My ballet recital!
+Dialogue: 0,0:03:15.64,0:03:17.20,Default,,0,0,0,,And fighting monsters.
+Dialogue: 0,0:03:17.41,0:03:18.56,Default,,0,0,0,,Well, back to the show.
+Dialogue: 0,0:03:18.86,0:03:22.46,Default,,0,0,0,,Cave of Peril, here there be drag...
+Dialogue: 0,0:03:22.70,0:03:23.54,Default,,0,0,0,,eens?
+Dialogue: 0,0:03:23.75,0:03:25.66,Default,,0,0,0,,Great, my two least favorite things.
+Dialogue: 0,0:03:25.74,0:03:27.76,Default,,0,0,0,,Flesh-rending monsters\Nand bad spelling.
+Dialogue: 0,0:03:30.56,0:03:33.53,Default,,0,0,0,,Dave, if we don't get that Star\Nof Night thingy we're gonna be living
+Dialogue: 0,0:03:33.60,0:03:36.12,Default,,0,0,0,,in new improved extra-crispy Udrogoth!
+Dialogue: 0,0:03:36.21,0:03:37.32,Default,,0,0,0,,But there's dragons in there!
+Dialogue: 0,0:03:37.40,0:03:38.29,Default,,0,0,0,,Big deal!
+Dialogue: 0,0:03:38.36,0:03:40.20,Default,,0,0,0,,Faffy's a dragon, and he's not scary.
+Dialogue: 0,0:03:41.99,0:03:42.54,Default,,0,0,0,,That's it!
+Dialogue: 0,0:03:42.62,0:03:44.43,Default,,0,0,0,,We can send Faffy in\Nto talk to the dragons.
+Dialogue: 0,0:03:44.51,0:03:46.37,Default,,0,0,0,,You know, like tell\N'em not to eat us and stuff.
+Dialogue: 0,0:03:46.78,0:03:48.05,Default,,0,0,0,,What do you say, Faffums?
+Dialogue: 0,0:03:49.13,0:03:50.00,Default,,0,0,0,,That's the spirit!
+Dialogue: 0,0:03:50.07,0:03:53.21,Default,,0,0,0,,But will Faffy be able to communicate\Nwith the terrible dragons?
+Dialogue: 0,0:03:53.46,0:03:55.49,Default,,0,0,0,,And most importantly to Faffy...
+Dialogue: 0,0:03:56.57,0:03:58.27,Default,,0,0,0,,...will they like him?
+Dialogue: 0,0:03:58.92,0:03:59.99,Default,,0,0,0,,What will they be like?
+Dialogue: 0,0:04:00.07,0:04:01.24,Default,,0,0,0,,Will they be his friends?
+Dialogue: 0,0:04:01.32,0:04:03.43,Default,,0,0,0,,Will they poke him\Nand call him 'Jasper'?
+Dialogue: 0,0:04:03.71,0:04:06.27,Default,,0,0,0,,All this runs through Faffy's mind...
+Dialogue: 0,0:04:06.75,0:04:09.28,Default,,0,0,0,,or it could, if his brain\Nweren't the size of a blueberry.
+Dialogue: 0,0:04:10.05,0:04:11.52,Default,,0,0,0,,Aah!
+Dialogue: 0,0:04:14.13,0:04:15.22,Default,,0,0,0,,What's this supposed to be?
+Dialogue: 0,0:04:15.30,0:04:16.84,Default,,0,0,0,,Yeah, supposed to be?
+Dialogue: 0,0:04:17.31,0:04:18.06,Default,,0,0,0,,Hey...
+Dialogue: 0,0:04:18.14,0:04:20.24,Default,,0,0,0,,I think it's a dragon!
+Dialogue: 0,0:04:20.39,0:04:21.69,Default,,0,0,0,,Ain't it cute?
+Dialogue: 0,0:04:28.20,0:04:29.16,Default,,0,0,0,,Okay, shrimpo!
+Dialogue: 0,0:04:29.24,0:04:30.79,Default,,0,0,0,,You're gonna tell\Nus how come you're here
+Dialogue: 0,0:04:30.87,0:04:33.90,Default,,0,0,0,,or we're gonna find out\Njust how far you can stretch!
+Dialogue: 0,0:04:33.97,0:04:36.13,Default,,0,0,0,,Yeah, far you can stretch!
+Dialogue: 0,0:04:39.19,0:04:40.61,Default,,0,0,0,,So there's some humans out there...
+Dialogue: 0,0:04:40.68,0:04:42.26,Default,,0,0,0,,and you're their pet?
+Dialogue: 0,0:04:42.78,0:04:44.81,Default,,0,0,0,,Heh, you can't be no pet, man!
+Dialogue: 0,0:04:45.22,0:04:46.27,Default,,0,0,0,,No, you can't!
+Dialogue: 0,0:04:46.55,0:04:47.45,Default,,0,0,0,,You're a dragon!
+Dialogue: 0,0:04:47.53,0:04:49.50,Default,,0,0,0,,You're a fierce, bloodthirsty beast!
+Dialogue: 0,0:04:49.72,0:04:50.63,Default,,0,0,0,,You breathe fire...
+Dialogue: 0,0:04:51.25,0:04:52.88,Default,,0,0,0,,Okay, so you breathe lightning.
+Dialogue: 0,0:04:53.12,0:04:54.20,Default,,0,0,0,,We ain't prejudiced.
+Dialogue: 0,0:04:54.28,0:04:57.55,Default,,0,0,0,,Point is,\Na dragon don't work for the man, dig?
+Dialogue: 0,0:04:58.05,0:04:58.94,Default,,0,0,0,,But nothing!
+Dialogue: 0,0:04:59.02,0:05:00.67,Default,,0,0,0,,You wanna be a real dragon, right?
+Dialogue: 0,0:05:01.13,0:05:02.82,Default,,0,0,0,,You wanna be cool, right?
+Dialogue: 0,0:05:03.35,0:05:04.97,Default,,0,0,0,,Then here's what you gotta do...
+Dialogue: 0,0:05:08.56,0:05:09.46,Default,,0,0,0,,Were they nice?
+Dialogue: 0,0:05:09.73,0:05:10.78,Default,,0,0,0,,Did they offer you hors d'oeuvres?
+Dialogue: 0,0:05:12.96,0:05:14.34,Default,,0,0,0,,They're gonna give\Nus the Star of Night?
+Dialogue: 0,0:05:14.48,0:05:15.17,Default,,0,0,0,,That's great!
+Dialogue: 0,0:05:18.33,0:05:20.48,Default,,0,0,0,,I don't like the looks of this cave...
+Dialogue: 0,0:05:20.55,0:05:21.61,Default,,0,0,0,,You think it's dangerous?
+Dialogue: 0,0:05:21.70,0:05:22.89,Default,,0,0,0,,No, just tacky.
+Dialogue: 0,0:05:22.97,0:05:25.10,Default,,0,0,0,,Hey that must be the Star of Night!
+Dialogue: 0,0:05:26.74,0:05:27.84,Default,,0,0,0,,Yeah, but I don't see any drag...
+Dialogue: 0,0:05:27.92,0:05:28.44,Default,,0,0,0,,...eep!
+Dialogue: 0,0:05:32.75,0:05:33.80,Default,,0,0,0,,Faffy, do something!
+Dialogue: 0,0:05:34.93,0:05:35.91,Default,,0,0,0,,You little creep!
+Dialogue: 0,0:05:35.98,0:05:37.12,Default,,0,0,0,,You set us up!
+Dialogue: 0,0:05:39.66,0:05:41.22,Default,,0,0,0,,So I guess you're\Ngonna eat us now, huh?
+Dialogue: 0,0:05:41.43,0:05:44.22,Default,,0,0,0,,No, we're fire-breathing dragons, man.
+Dialogue: 0,0:05:44.29,0:05:45.57,Default,,0,0,0,,All we eat is coal.
+Dialogue: 0,0:05:45.65,0:05:48.39,Default,,0,0,0,,Coal-burgers,\Ncoal-eroni pizza, coal-cola...
+Dialogue: 0,0:05:48.47,0:05:50.55,Default,,0,0,0,,I make a mean coal-slaw, sweetie.
+Dialogue: 0,0:05:51.27,0:05:52.82,Default,,0,0,0,,But we got other plans for you.
+Dialogue: 0,0:05:52.90,0:05:54.33,Default,,0,0,0,,Yeah, plans for you!
+Dialogue: 0,0:05:57.87,0:05:58.96,Default,,0,0,0,,Eh, it could be worse.
+Dialogue: 0,0:05:59.04,0:05:59.70,Default,,0,0,0,,How?
+Dialogue: 0,0:05:59.78,0:06:01.17,Default,,0,0,0,,Dave could be allergic to coal.
+Dialogue: 0,0:06:01.25,0:06:01.76,Default,,0,0,0,,He is.
+Dialogue: 0,0:06:04.09,0:06:04.63,Default,,0,0,0,,Oh yeah.
+Dialogue: 0,0:06:04.71,0:06:07.10,Default,,0,0,0,,While Dave and Fang toil in misery...
+Dialogue: 0,0:06:07.27,0:06:10.80,Default,,0,0,0,,Faffy is learning the ins\Nand outs of being a real dragon.
+Dialogue: 0,0:06:11.32,0:06:12.90,Default,,0,0,0,,Way to betray your friends, kid!
+Dialogue: 0,0:06:12.98,0:06:14.79,Default,,0,0,0,,Welcome to our posse!
+Dialogue: 0,0:06:15.43,0:06:17.37,Default,,0,0,0,,He learns how to roar!
+Dialogue: 0,0:06:30.72,0:06:33.21,Default,,0,0,0,,He learns how to look menacing!
+Dialogue: 0,0:06:40.35,0:06:41.87,Default,,0,0,0,,Aah!
+Dialogue: 0,0:06:46.54,0:06:50.43,Default,,0,0,0,,He learns how to get stubborn\Nketchup stains out of your wings.
+Dialogue: 0,0:06:52.09,0:06:56.17,Default,,0,0,0,,But Faffy is torn by guilt\Nover his betrayal of Dave and Fang.
+Dialogue: 0,0:06:56.61,0:06:58.60,Default,,0,0,0,,Guilt which he deals with by...
+Dialogue: 0,0:06:59.78,0:07:01.38,Default,,0,0,0,,... completely forgetting about it.
+Dialogue: 0,0:07:01.65,0:07:04.20,Default,,0,0,0,,Such are the advantages\Nof a one-digit IQ.
+Dialogue: 0,0:07:04.46,0:07:05.10,Default,,0,0,0,,Meanwhile...
+Dialogue: 0,0:07:05.42,0:07:07.29,Default,,0,0,0,,... Udrogoth's temperature is rising.
+Dialogue: 0,0:07:07.37,0:07:09.72,Default,,0,0,0,,Its tourist attractions\Nhave been the hardest hit.
+Dialogue: 0,0:07:09.80,0:07:10.80,Default,,0,0,0,,Especially...
+Dialogue: 0,0:07:11.40,0:07:12.88,Default,,0,0,0,,... the ice-skating rink...
+Dialogue: 0,0:07:14.08,0:07:15.34,Default,,0,0,0,,... the House of Wax,
+Dialogue: 0,0:07:16.14,0:07:18.47,Default,,0,0,0,,and of course, the world-famous...
+Dialogue: 0,0:07:18.54,0:07:21.03,Default,,0,0,0,,... Museum of Things That\NExplode When They Get Hot.
+Dialogue: 0,0:07:23.76,0:07:26.39,Default,,0,0,0,,Princess Candy does her best\Nto deal with these emergencies
+Dialogue: 0,0:07:26.47,0:07:28.32,Default,,0,0,0,,by boldly and heroically...
+Dialogue: 0,0:07:28.79,0:07:29.88,Default,,0,0,0,,working on her tan.
+Dialogue: 0,0:07:30.74,0:07:31.99,Default,,0,0,0,,Okay, okay... I found it.
+Dialogue: 0,0:07:32.08,0:07:33.17,Default,,0,0,0,,The cold spell!
+Dialogue: 0,0:07:33.25,0:07:34.69,Default,,0,0,0,,Woop-de-dingle-doo.
+Dialogue: 0,0:07:35.39,0:07:36.39,Default,,0,0,0,,Eee-foom-prog!
+Dialogue: 0,0:07:36.77,0:07:37.37,Default,,0,0,0,,Uh-oh.
+Dialogue: 0,0:07:38.16,0:07:40.61,Default,,0,0,0,,Ost-ro-pog-yoo-lard!
+Dialogue: 0,0:07:41.27,0:07:43.32,Default,,0,0,0,,Glob-veer-myoo-sist!
+Dialogue: 0,0:07:44.53,0:07:45.49,Default,,0,0,0,,Spring Break!
+Dialogue: 0,0:07:45.56,0:07:46.03,Default,,0,0,0,,Hey!
+Dialogue: 0,0:07:46.47,0:07:47.64,Default,,0,0,0,,Party!
+Dialogue: 0,0:07:49.71,0:07:51.46,Default,,0,0,0,,And, back in the Cave of Peril...
+Dialogue: 0,0:07:53.51,0:07:55.29,Default,,0,0,0,,Yeah, squeep-blurp!
+Dialogue: 0,0:07:55.37,0:07:57.05,Default,,0,0,0,,Hey, you know what'd\Nbe a kick in the pants?
+Dialogue: 0,0:07:57.19,0:07:58.80,Default,,0,0,0,,Let's torment the humans!
+Dialogue: 0,0:07:58.93,0:07:59.51,Default,,0,0,0,,-Huh?\N-Yeah!
+Dialogue: 0,0:07:59.59,0:08:00.92,Default,,0,0,0,,-Let's do it.\N-Right on!
+Dialogue: 0,0:08:05.28,0:08:07.55,Default,,0,0,0,,Faffy!
+Dialogue: 0,0:08:08.09,0:08:09.00,Default,,0,0,0,,Haw, haw!
+Dialogue: 0,0:08:09.37,0:08:10.81,Default,,0,0,0,,See how I make the\Nhuman look foolish...
+Dialogue: 0,0:08:10.89,0:08:14.11,Default,,0,0,0,,by turning him into a foolish clown,\Nwho is a fool!
+Dialogue: 0,0:08:15.65,0:08:17.99,Default,,0,0,0,,I am very disappointed in you, Faffy.
+Dialogue: 0,0:08:24.22,0:08:25.60,Default,,0,0,0,,Seeing Dave suffering,
+Dialogue: 0,0:08:25.68,0:08:27.25,Default,,0,0,0,,Faffy can't help but remember all
+Dialogue: 0,0:08:27.33,0:08:29.30,Default,,0,0,0,,the wonderful times\Nthey've had together.
+Dialogue: 0,0:08:46.26,0:08:49.73,Default,,0,0,0,,Remembering these joyous\Nmoments with Dave arouses in Faffy
+Dialogue: 0,0:08:49.81,0:08:52.57,Default,,0,0,0,,a certain feeling towards\Nhis fellow dragons...
+Dialogue: 0,0:08:53.47,0:08:56.00,Default,,0,0,0,,blind, unrelenting fury!
+Dialogue: 0,0:09:01.11,0:09:01.62,Default,,0,0,0,,Hah!
+Dialogue: 0,0:09:01.71,0:09:04.65,Default,,0,0,0,,Looks like shrimpo doesn't\Nlike how we're treating his humans!
+Dialogue: 0,0:09:04.72,0:09:06.40,Default,,0,0,0,,Yeah, treating his humans!
+Dialogue: 0,0:09:06.48,0:09:09.25,Default,,0,0,0,,Man, why do you always do\Nthat thing where you say "yeah"
+Dialogue: 0,0:09:09.33,0:09:10.94,Default,,0,0,0,,and repeat whatever I just said?
+Dialogue: 0,0:09:11.02,0:09:13.00,Default,,0,0,0,,I see it as a sort of signature,
+Dialogue: 0,0:09:13.07,0:09:16.97,Default,,0,0,0,,a verbal flourish that sets me apart\Nin a world of rampant conformity.
+Dialogue: 0,0:09:17.45,0:09:18.16,Default,,0,0,0,,Uh...
+Dialogue: 0,0:09:18.24,0:09:18.90,Default,,0,0,0,,yeah.
+Dialogue: 0,0:09:19.34,0:09:20.68,Default,,0,0,0,,So shrimpo's mad, huh?
+Dialogue: 0,0:09:20.83,0:09:22.11,Default,,0,0,0,,What're ya gonna do, shrimpo?
+Dialogue: 0,0:09:22.19,0:09:23.07,Default,,0,0,0,,Ya gonna...\NAah!
+Dialogue: 0,0:09:23.23,0:09:27.79,Default,,0,0,0,,Lo, Faffy's rage gives him\Nthe strength of a hundred bulls...
+Dialogue: 0,0:09:27.87,0:09:30.02,Default,,0,0,0,,or three hundred horses,
+Dialogue: 0,0:09:30.10,0:09:33.63,Default,,0,0,0,,or nine hundred and\Nsixty-two very large dogs,
+Dialogue: 0,0:09:33.71,0:09:35.69,Default,,0,0,0,,twelve groundhogs and a badger.
+Dialogue: 0,0:09:38.21,0:09:40.16,Default,,0,0,0,,No! No more!\NNo more! We give!
+Dialogue: 0,0:09:41.64,0:09:42.65,Default,,0,0,0,,Wow, Faffy!
+Dialogue: 0,0:09:42.73,0:09:43.92,Default,,0,0,0,,Who cares if you betrayed us?
+Dialogue: 0,0:09:44.00,0:09:45.88,Default,,0,0,0,,It was worth it just to see you go all
+Dialogue: 0,0:09:45.96,0:09:47.21,Default,,0,0,0,,Kung Fu on those guys!
+Dialogue: 0,0:09:48.03,0:09:49.81,Default,,0,0,0,,Aw, don't take the Star of Night!
+Dialogue: 0,0:09:49.97,0:09:52.14,Default,,0,0,0,,My Mom gave me that for Arbor Day!
+Dialogue: 0,0:09:54.28,0:09:55.64,Default,,0,0,0,,Take it! Take it! Take it!
+Dialogue: 0,0:09:57.72,0:09:59.12,Default,,0,0,0,,I'm so proud of you, Faffums!
+Dialogue: 0,0:09:59.36,0:10:00.88,Default,,0,0,0,,The way you stood\Nup to those bullies...
+Dialogue: 0,0:10:00.97,0:10:02.30,Default,,0,0,0,,you're just peachy!
+Dialogue: 0,0:10:04.26,0:10:04.99,Default,,0,0,0,,Bejabbers.
+Dialogue: 0,0:10:07.50,0:10:11.35,Default,,0,0,0,,And so, our heroes return\Nto Udrogoth with the Star of Night,
+Dialogue: 0,0:10:11.53,0:10:13.08,Default,,0,0,0,,arriving just in time...
+Dialogue: 0,0:10:13.16,0:10:15.11,Default,,0,0,0,,to find that everything is okay.
+Dialogue: 0,0:10:15.18,0:10:17.02,Default,,0,0,0,,What do you mean you\Nfixed it without us?!
+Dialogue: 0,0:10:17.26,0:10:20.02,Default,,0,0,0,,I just talked to that Nomad\Nguy and he undid the curse.
+Dialogue: 0,0:10:20.10,0:10:22.30,Default,,0,0,0,,Turns out he's a sucker\Nfor a girl with a tan.
+Dialogue: 0,0:10:22.47,0:10:24.38,Default,,0,0,0,,So you saved Udrogoth by...
+Dialogue: 0,0:10:24.59,0:10:28.13,Default,,0,0,0,,...boldly and heroically\Nworking on my tan.
+Dialogue: 0,0:10:28.44,0:10:29.53,Default,,0,0,0,,Pretty neat, huh?
+Dialogue: 0,0:10:29.67,0:10:31.58,Default,,0,0,0,,I can't believe we went\Nto all that trouble for nothing!
+Dialogue: 0,0:10:32.06,0:10:33.08,Default,,0,0,0,,Aah!
+Dialogue: 0,0:10:34.00,0:10:34.80,Default,,0,0,0,,Doop!
+Dialogue: 0,0:10:37.94,0:10:40.24,Default,,0,0,0,,We come to your door to\Nsell our wares, and you crush us?
+Dialogue: 0,0:10:40.31,0:10:41.60,Default,,0,0,0,,Impudent dog!
+Dialogue: 0,0:10:41.68,0:10:43.66,Default,,0,0,0,,We put a curse upon your land!
+Dialogue: 0,0:10:43.88,0:10:45.20,Default,,0,0,0,,Dave!
+Dialogue: 0,0:10:45.54,0:10:48.01,Default,,0,0,0,,Though you complain, to heck and back
+Dialogue: 0,0:10:48.09,0:10:50.48,Default,,0,0,0,,we curse you with a fade to black!
+Dialogue: 0,0:10:51.33,0:10:53.69,Default,,0,0,0,,Does that mean the show's over, Dave?
+Dialogue: 0,0:10:53.83,0:10:54.75,Default,,0,0,0,,I guess.
+Dialogue: 0,0:11:04.55,0:11:05.29,Default,,0,0,0,,Bejabbers!
+Dialogue: 0,0:11:07.47,0:11:12.61,Default,,0,0,0,,We join Dave as he returns from a quest\Nin the Valley of Sharp Pointy Things.
+Dialogue: 0,0:11:12.97,0:11:13.56,Default,,0,0,0,,Barely...
+Dialogue: 0,0:11:14.07,0:11:14.71,Default,,0,0,0,,made it...
+Dialogue: 0,0:11:14.90,0:11:16.24,Default,,0,0,0,,so dangerous...
+Dialogue: 0,0:11:16.52,0:11:17.15,Default,,0,0,0,,everything...
+Dialogue: 0,0:11:17.23,0:11:17.99,Default,,0,0,0,,so...
+Dialogue: 0,0:11:18.35,0:11:18.86,Default,,0,0,0,,pointy.
+Dialogue: 0,0:11:18.94,0:11:19.50,Default,,0,0,0,,Did you get it?
+Dialogue: 0,0:11:19.58,0:11:20.41,Default,,0,0,0,,Had to fight...
+Dialogue: 0,0:11:20.92,0:11:21.81,Default,,0,0,0,,fire demons...
+Dialogue: 0,0:11:22.24,0:11:24.73,Default,,0,0,0,,overcome army of vampire goats...
+Dialogue: 0,0:11:25.17,0:11:26.15,Default,,0,0,0,,but I got it...
+Dialogue: 0,0:11:26.33,0:11:29.03,Default,,0,0,0,,The Mystic Rose of Nyar-Lafong!
+Dialogue: 0,0:11:32.67,0:11:33.85,Default,,0,0,0,,Much better.
+Dialogue: 0,0:11:34.38,0:11:37.55,Default,,0,0,0,,You made me go through all that\Njust so you could have some deodorant?
+Dialogue: 0,0:11:37.62,0:11:38.07,Default,,0,0,0,,Uh-huh.
+Dialogue: 0,0:11:38.26,0:11:38.85,Default,,0,0,0,,Thanks.
+Dialogue: 0,0:11:38.92,0:11:39.62,Default,,0,0,0,,That does it!
+Dialogue: 0,0:11:39.71,0:11:41.44,Default,,0,0,0,,I am sick of you bossing me around.
+Dialogue: 0,0:11:41.51,0:11:44.16,Default,,0,0,0,,I am never, ever doing\Nanything you say ever again!
+Dialogue: 0,0:11:44.25,0:11:45.70,Default,,0,0,0,,Never... never... never!
+Dialogue: 0,0:11:45.78,0:11:46.38,Default,,0,0,0,,Uh-huh.
+Dialogue: 0,0:11:46.66,0:11:47.62,Default,,0,0,0,,Get me a lemonade, 'kay?
+Dialogue: 0,0:11:49.08,0:11:49.74,Default,,0,0,0,,Come quick!
+Dialogue: 0,0:11:50.28,0:11:51.76,Default,,0,0,0,,Mom and Dad are on the crystal ball!
+Dialogue: 0,0:11:52.01,0:11:52.48,Default,,0,0,0,,Hi, kids!
+Dialogue: 0,0:11:52.56,0:11:53.81,Default,,0,0,0,,Did you get the presents we sent?
+Dialogue: 0,0:11:53.88,0:11:55.21,Default,,0,0,0,,Not yet.\N Did you send them by mail?
+Dialogue: 0,0:11:55.29,0:11:56.79,Default,,0,0,0,,No, by catapult.
+Dialogue: 0,0:11:58.34,0:11:58.99,Default,,0,0,0,,Aah!
+Dialogue: 0,0:11:59.07,0:12:00.00,Default,,0,0,0,,Ah... here they are.
+Dialogue: 0,0:12:02.99,0:12:04.80,Default,,0,0,0,,It's just a few souvenirs\Nwe picked up while
+Dialogue: 0,0:12:04.87,0:12:06.57,Default,,0,0,0,,we're traveling the\Nworld fighting evil.
+Dialogue: 0,0:12:06.72,0:12:08.89,Default,,0,0,0,,"My parents defeated\Nthe Dread Legions of Terror
+Dialogue: 0,0:12:08.97,0:12:10.54,Default,,0,0,0,,and all I got was this lousy T-shirt."
+Dialogue: 0,0:12:10.70,0:12:12.37,Default,,0,0,0,,Ooh, a Fortress of Evil snow globe.
+Dialogue: 0,0:12:12.54,0:12:13.29,Default,,0,0,0,,These are collectible!
+Dialogue: 0,0:12:13.38,0:12:15.08,Default,,0,0,0,,What kind of jewel is this?
+Dialogue: 0,0:12:15.23,0:12:18.76,Default,,0,0,0,,It's actually crystallized swamp\Ngoblin mucus glazed with hog snot.
+Dialogue: 0,0:12:18.83,0:12:19.39,Default,,0,0,0,,Whatever!
+Dialogue: 0,0:12:19.47,0:12:20.71,Default,,0,0,0,,As long as it's cute.
+Dialogue: 0,0:12:21.94,0:12:22.73,Default,,0,0,0,,What's this?
+Dialogue: 0,0:12:23.02,0:12:23.83,Default,,0,0,0,,Garglepipes.
+Dialogue: 0,0:12:23.91,0:12:27.29,Default,,0,0,0,,They're only the nastiest,\Nmost annoying musical instrument ever.
+Dialogue: 0,0:12:27.37,0:12:28.00,Default,,0,0,0,,So...
+Dialogue: 0,0:12:28.14,0:12:29.21,Default,,0,0,0,,you don't like them?
+Dialogue: 0,0:12:30.46,0:12:30.91,Default,,0,0,0,,Dave!
+Dialogue: 0,0:12:30.99,0:12:33.01,Default,,0,0,0,,I order you not to play those!
+Dialogue: 0,0:12:33.16,0:12:35.49,Default,,0,0,0,,Sounds like someone's\Nstill trying to boss me around!
+Dialogue: 0,0:12:38.31,0:12:39.32,Default,,0,0,0,,Well, we've gotta go.
+Dialogue: 0,0:12:39.40,0:12:41.16,Default,,0,0,0,,But you're coming home soon, right?
+Dialogue: 0,0:12:41.38,0:12:42.41,Default,,0,0,0,,Very soon, honey.
+Dialogue: 0,0:12:42.49,0:12:45.05,Default,,0,0,0,,We just have to defeat\Nall the evil in the world first.
+Dialogue: 0,0:12:45.13,0:12:47.03,Default,,0,0,0,,I hear there's some in Australia.
+Dialogue: 0,0:12:47.11,0:12:47.60,Default,,0,0,0,,'Bye!
+Dialogue: 0,0:12:47.68,0:12:49.86,Default,,0,0,0,,And don't forget to\Nclean Faffy's litter box!
+Dialogue: 0,0:12:50.33,0:12:51.64,Default,,0,0,0,,I knew I was forgetting something.
+Dialogue: 0,0:12:51.88,0:12:53.15,Default,,0,0,0,,And at that very moment...
+Dialogue: 0,0:12:53.61,0:12:56.83,Default,,0,0,0,,... deep within Faffy's litter box,\Nsomething horrible was...
+Dialogue: 0,0:12:57.24,0:12:58.22,Default,,0,0,0,,stirring.
+Dialogue: 0,0:13:00.58,0:13:01.55,Default,,0,0,0,,But who cares?
+Dialogue: 0,0:13:01.78,0:13:02.76,Default,,0,0,0,,Back to our story.
+Dialogue: 0,0:13:03.46,0:13:06.57,Default,,0,0,0,,Sometimes I think Mom\Nand Dad are never coming back.
+Dialogue: 0,0:13:06.75,0:13:08.06,Default,,0,0,0,,Aw, sure they are, Fang.
+Dialogue: 0,0:13:08.26,0:13:09.31,Default,,0,0,0,,-Right, Dave?\N-Of course.
+Dialogue: 0,0:13:09.48,0:13:12.74,Default,,0,0,0,,And when they do, I can\Nserenade them on the garglepipes.
+Dialogue: 0,0:13:15.59,0:13:19.78,Default,,0,0,0,,And so, Dave revenges himself upon\NCandy by practicing the garglepipes...
+Dialogue: 0,0:13:20.60,0:13:22.13,Default,,0,0,0,,very loudly.
+Dialogue: 0,0:13:36.17,0:13:36.78,Default,,0,0,0,,Stop it!
+Dialogue: 0,0:13:36.86,0:13:38.83,Default,,0,0,0,,I'm commanding you to stop!
+Dialogue: 0,0:13:38.91,0:13:41.11,Default,,0,0,0,,I told you, I'm not letting\Nyou boss me around anymore.
+Dialogue: 0,0:13:41.57,0:13:42.81,Default,,0,0,0,,Now, if you'll excuse me...
+Dialogue: 0,0:13:43.04,0:13:43.59,Default,,0,0,0,,But Dave!
+Dialogue: 0,0:13:43.66,0:13:45.67,Default,,0,0,0,,It's loud enough to wake the dead!
+Dialogue: 0,0:13:45.75,0:13:46.40,Default,,0,0,0,,Don't be silly.
+Dialogue: 0,0:13:48.03,0:13:51.13,Default,,0,0,0,,But little does Dave\Nknow that Candy is right.
+Dialogue: 0,0:13:52.91,0:13:55.60,Default,,0,0,0,,Dave's music is loud\Nenough to wake the dead.
+Dialogue: 0,0:13:55.80,0:13:57.05,Default,,0,0,0,,And not just wake it...
+Dialogue: 0,0:13:57.12,0:13:58.63,Default,,0,0,0,,but set it free.
+Dialogue: 0,0:14:02.39,0:14:03.20,Default,,0,0,0,,What?
+Dialogue: 0,0:14:04.04,0:14:04.59,Default,,0,0,0,,Beg pardon?
+Dialogue: 0,0:14:05.49,0:14:06.63,Default,,0,0,0,,Sorry, didn't quite catch that.
+Dialogue: 0,0:14:08.10,0:14:09.81,Default,,0,0,0,,...with a fondue fork!
+Dialogue: 0,0:14:10.55,0:14:11.53,Default,,0,0,0,,I don't know who you are,
+Dialogue: 0,0:14:11.60,0:14:14.99,Default,,0,0,0,,but anyone who stopped that\Nhorrible noise can't be all bad.
+Dialogue: 0,0:14:15.21,0:14:15.69,Default,,0,0,0,,Despite that...
+Dialogue: 0,0:14:15.77,0:14:17.43,Default,,0,0,0,,... totally heinous comb-over.
+Dialogue: 0,0:14:18.62,0:14:20.05,Default,,0,0,0,,I am...
+Dialogue: 0,0:14:20.26,0:14:22.11,Default,,0,0,0,,Quozmir!
+Dialogue: 0,0:14:22.20,0:14:23.54,Default,,0,0,0,,The ancient Udrogothian god of...
+Dialogue: 0,0:14:23.62,0:14:24.80,Default,,0,0,0,,freshly laundered trousers?
+Dialogue: 0,0:14:24.87,0:14:25.81,Default,,0,0,0,,You've really heard of me?
+Dialogue: 0,0:14:25.89,0:14:27.53,Default,,0,0,0,,Once, at the Ruggleman Bar Mitzvah.
+Dialogue: 0,0:14:27.88,0:14:30.47,Default,,0,0,0,,For eons have I been imprisoned!
+Dialogue: 0,0:14:30.65,0:14:35.39,Default,,0,0,0,,Now at last I am\Nfree to roam the earth!
+Dialogue: 0,0:14:35.47,0:14:39.73,Default,,0,0,0,,Free to wreak havoc upon humanity!
+Dialogue: 0,0:14:39.90,0:14:40.77,Default,,0,0,0,,Free...
+Dialogue: 0,0:14:40.85,0:14:43.21,Default,,0,0,0,,to use the first rest room I can find.
+Dialogue: 0,0:14:43.28,0:14:45.67,Default,,0,0,0,,Man, I've been holding\Nit since eight thousand B.C.!
+Dialogue: 0,0:14:47.29,0:14:48.13,Default,,0,0,0,,See that?
+Dialogue: 0,0:14:48.20,0:14:51.60,Default,,0,0,0,,You unleashed an ancient\Nevil upon an unsuspecting world!
+Dialogue: 0,0:14:51.78,0:14:53.94,Default,,0,0,0,,So? You left hair in the drain!
+Dialogue: 0,0:14:57.53,0:14:59.69,Default,,0,0,0,,Hear me, puny mortals!
+Dialogue: 0,0:14:59.84,0:15:01.90,Default,,0,0,0,,I, Quozmir, have returned!
+Dialogue: 0,0:15:02.07,0:15:04.94,Default,,0,0,0,,You will pay tribute to me,\Nor face the terrible...
+Dialogue: 0,0:15:05.02,0:15:06.03,Default,,0,0,0,,ooh...
+Dialogue: 0,0:15:06.43,0:15:07.12,Default,,0,0,0,,shiny...
+Dialogue: 0,0:15:07.20,0:15:08.50,Default,,0,0,0,,... shiny!
+Dialogue: 0,0:15:09.89,0:15:10.85,Default,,0,0,0,,What was I saying?
+Dialogue: 0,0:15:11.14,0:15:14.79,Default,,0,0,0,,Oh yeah... or face the terrible, um...
+Dialogue: 0,0:15:15.63,0:15:16.66,Default,,0,0,0,,Water buffaloes?
+Dialogue: 0,0:15:16.80,0:15:17.42,Default,,0,0,0,,Pin cushions?
+Dialogue: 0,0:15:17.49,0:15:18.88,Default,,0,0,0,,Small bowls of chicken broth?
+Dialogue: 0,0:15:18.97,0:15:23.89,Default,,0,0,0,,Or face the terrible\Nsmall bowls of chicken broth.
+Dialogue: 0,0:15:25.35,0:15:26.33,Default,,0,0,0,,That doesn't sound right.
+Dialogue: 0,0:15:26.41,0:15:27.53,Default,,0,0,0,,Consequences!
+Dialogue: 0,0:15:28.28,0:15:31.03,Default,,0,0,0,,Or face the terrible consequences!
+Dialogue: 0,0:15:31.26,0:15:32.33,Default,,0,0,0,,Like this...
+Dialogue: 0,0:15:32.85,0:15:34.44,Default,,0,0,0,,I'm still alive, man.
+Dialogue: 0,0:15:34.67,0:15:35.74,Default,,0,0,0,,And this!
+Dialogue: 0,0:15:36.73,0:15:37.64,Default,,0,0,0,,I'm not.
+Dialogue: 0,0:15:37.89,0:15:40.11,Default,,0,0,0,,And this!
+Dialogue: 0,0:15:43.13,0:15:45.50,Default,,0,0,0,,Oh, Mighty Quozmir!
+Dialogue: 0,0:15:45.58,0:15:47.71,Default,,0,0,0,,We praise thee!
+Dialogue: 0,0:15:48.47,0:15:52.72,Default,,0,0,0,,I've prepared a list of the proper rituals\Nand ceremonies to be used in praising me.
+Dialogue: 0,0:15:53.48,0:15:56.97,Default,,0,0,0,,Thus do the people of Udrogoth\Nbegin to pay tribute to Quozmir.
+Dialogue: 0,0:15:57.22,0:15:59.97,Default,,0,0,0,,They wear the appropriate\Nceremonial headgear.
+Dialogue: 0,0:16:01.27,0:16:03.49,Default,,0,0,0,,They make ritual offerings\Nof carrot peelers,
+Dialogue: 0,0:16:03.57,0:16:07.39,Default,,0,0,0,,single-serving pizzas\Nand dolls made from earwax.
+Dialogue: 0,0:16:07.69,0:16:10.79,Default,,0,0,0,,And they build several large\Ntemples using nothing but the skin
+Dialogue: 0,0:16:10.87,0:16:13.76,Default,,0,0,0,,that forms on chocolate\Npudding when it sits out too long.
+Dialogue: 0,0:16:14.15,0:16:14.88,Default,,0,0,0,,Dave!
+Dialogue: 0,0:16:14.96,0:16:16.46,Default,,0,0,0,,You gotta stop Quozmir!
+Dialogue: 0,0:16:16.54,0:16:18.27,Default,,0,0,0,,He's making monkeys out of everyone!
+Dialogue: 0,0:16:18.35,0:16:19.18,Default,,0,0,0,,You're exaggerating.
+Dialogue: 0,0:16:19.26,0:16:20.03,Default,,0,0,0,,Not really.
+Dialogue: 0,0:16:20.11,0:16:24.27,Default,,0,0,0,,"Item six: dressing as a monkey\Nis essential to praising Quozmir.
+Dialogue: 0,0:16:24.46,0:16:26.38,Default,,0,0,0,,Ah, but be sure to\Naccessorize properly! "
+Dialogue: 0,0:16:27.47,0:16:28.90,Default,,0,0,0,,This is all your fault!
+Dialogue: 0,0:16:29.15,0:16:32.05,Default,,0,0,0,,Hey, I wouldn't have been playing the\Ngarglepipes if she hadn't bossed me around!
+Dialogue: 0,0:16:32.12,0:16:36.94,Default,,0,0,0,,Well, I wouldn't have bossed\Nyou around if I hadn't... wanted... to!
+Dialogue: 0,0:16:37.13,0:16:37.79,Default,,0,0,0,,Fine!
+Dialogue: 0,0:16:39.33,0:16:41.81,Default,,0,0,0,,Dave's garglepipes\Nhave a disastrous effect.
+Dialogue: 0,0:16:42.39,0:16:45.03,Default,,0,0,0,,Who's making that infernal racket?
+Dialogue: 0,0:16:45.10,0:16:45.95,Default,,0,0,0,,Bejabbers!
+Dialogue: 0,0:16:46.47,0:16:47.09,Default,,0,0,0,,Hey!
+Dialogue: 0,0:16:47.17,0:16:49.50,Default,,0,0,0,,Why aren't you dressed\Nlike a monkey? Hah!
+Dialogue: 0,0:16:49.77,0:16:54.06,Default,,0,0,0,,The people of Udrogoth will\Nknow what it means to defy Quozmir...
+Dialogue: 0,0:16:54.14,0:16:58.91,Default,,0,0,0,,when I destroy their Princess\Nbefore their very eyes!
+Dialogue: 0,0:16:59.34,0:17:00.48,Default,,0,0,0,,Aah!
+Dialogue: 0,0:17:00.78,0:17:01.94,Default,,0,0,0,,-Is he gone?\N-Dave!
+Dialogue: 0,0:17:02.02,0:17:03.59,Default,,0,0,0,,He's gonna destroy Candy!
+Dialogue: 0,0:17:03.67,0:17:06.84,Default,,0,0,0,,And what, even though she keeps bossing\Nme around I'm supposed to go rescue her?
+Dialogue: 0,0:17:06.92,0:17:07.84,Default,,0,0,0,,-Yes!\N-Why?
+Dialogue: 0,0:17:07.93,0:17:09.40,Default,,0,0,0,,I think you know the answer.
+Dialogue: 0,0:17:09.48,0:17:10.18,Default,,0,0,0,,You're right.
+Dialogue: 0,0:17:10.37,0:17:13.01,Default,,0,0,0,,Because she's my\Nsister and I love her.
+Dialogue: 0,0:17:14.48,0:17:17.61,Default,,0,0,0,,I was gonna say because if he didn't I'd\Nyank off his head and play volleyball with it...
+Dialogue: 0,0:17:17.69,0:17:19.32,Default,,0,0,0,,but, I like his reason better.
+Dialogue: 0,0:17:21.13,0:17:22.48,Default,,0,0,0,,People of Udrogoth!
+Dialogue: 0,0:17:22.71,0:17:24.61,Default,,0,0,0,,In order to demonstrate\Nthe terrible...
+Dialogue: 0,0:17:24.76,0:17:25.48,Default,,0,0,0,,uh...
+Dialogue: 0,0:17:25.66,0:17:26.84,Default,,0,0,0,,Consequences!
+Dialogue: 0,0:17:26.92,0:17:29.75,Default,,0,0,0,,...consequences of defying Quozmir,
+Dialogue: 0,0:17:29.94,0:17:34.07,Default,,0,0,0,,I will use my magical powers\Nto destroy your Princess!
+Dialogue: 0,0:17:35.43,0:17:38.77,Default,,0,0,0,,But first,\NI will use my magical powers to...
+Dialogue: 0,0:17:38.86,0:17:40.61,Default,,0,0,0,,pull a rabbit from a hat!
+Dialogue: 0,0:17:43.18,0:17:44.52,Default,,0,0,0,,Thank you, thank you!
+Dialogue: 0,0:17:44.60,0:17:45.34,Default,,0,0,0,,And now...
+Dialogue: 0,0:17:45.42,0:17:47.46,Default,,0,0,0,,sayonara, Princess!
+Dialogue: 0,0:17:47.64,0:17:48.54,Default,,0,0,0,,Stop!
+Dialogue: 0,0:17:48.94,0:17:51.13,Default,,0,0,0,,I'm here to save my sister,\Nyou fiendish...
+Dialogue: 0,0:17:52.20,0:17:53.16,Default,,0,0,0,,fiendy-guy!
+Dialogue: 0,0:17:53.70,0:17:55.17,Default,,0,0,0,,Just as soon as she apologizes.
+Dialogue: 0,0:17:55.25,0:17:57.69,Default,,0,0,0,,I am so sorry.
+Dialogue: 0,0:17:57.86,0:17:59.49,Default,,0,0,0,,That didn't sound very sincere.
+Dialogue: 0,0:17:59.68,0:18:00.25,Default,,0,0,0,,Thank you.
+Dialogue: 0,0:18:00.69,0:18:02.64,Default,,0,0,0,,I really am sorry, Dave.
+Dialogue: 0,0:18:02.71,0:18:03.14,Default,,0,0,0,,I...
+Dialogue: 0,0:18:03.63,0:18:08.73,Default,,0,0,0,,I promise I'll try not\Nto boss you around... as much.
+Dialogue: 0,0:18:09.04,0:18:10.71,Default,,0,0,0,,I think that's the\Nbest you're gonna get.
+Dialogue: 0,0:18:10.80,0:18:12.07,Default,,0,0,0,,Yeah, I guess you're right.
+Dialogue: 0,0:18:13.13,0:18:13.87,Default,,0,0,0,,Anyway...
+Dialogue: 0,0:18:13.95,0:18:14.74,Default,,0,0,0,,evil one!
+Dialogue: 0,0:18:14.97,0:18:17.04,Default,,0,0,0,,Feel the power of my Enchanted Sword!
+Dialogue: 0,0:18:19.50,0:18:21.22,Default,,0,0,0,,That's the best you can do?
+Dialogue: 0,0:18:21.46,0:18:23.32,Default,,0,0,0,,You don't have to be rude about it!
+Dialogue: 0,0:18:23.46,0:18:25.38,Default,,0,0,0,,Hang on, let me do a systems check.
+Dialogue: 0,0:18:27.95,0:18:28.76,Default,,0,0,0,,Bejabbers.
+Dialogue: 0,0:18:28.84,0:18:30.59,Default,,0,0,0,,Nope, I'm working fine.
+Dialogue: 0,0:18:30.92,0:18:31.79,Default,,0,0,0,,Aah!
+Dialogue: 0,0:18:32.08,0:18:33.05,Default,,0,0,0,,Quozmir!
+Dialogue: 0,0:18:33.20,0:18:35.25,Default,,0,0,0,,Face the wrath of Fang!
+Dialogue: 0,0:18:35.58,0:18:37.17,Default,,0,0,0,,Aah!
+Dialogue: 0,0:18:46.12,0:18:48.33,Default,,0,0,0,,I softened him up for ya.
+Dialogue: 0,0:18:48.84,0:18:50.10,Default,,0,0,0,,I'm here!
+Dialogue: 0,0:18:50.44,0:18:52.84,Default,,0,0,0,,Sorry it took me so long,\NI was getting a bikini wax.
+Dialogue: 0,0:18:53.01,0:18:53.54,Default,,0,0,0,,Ew.
+Dialogue: 0,0:18:53.62,0:18:54.75,Default,,0,0,0,,All right, big guy!
+Dialogue: 0,0:18:55.14,0:18:56.43,Default,,0,0,0,,Kez-rah-foon!
+Dialogue: 0,0:18:57.45,0:18:59.80,Default,,0,0,0,,Wow, you cured my\Nmale pattern baldness!
+Dialogue: 0,0:18:59.87,0:19:00.74,Default,,0,0,0,,Thanks!
+Dialogue: 0,0:19:00.89,0:19:02.42,Default,,0,0,0,,How come it don't work on my hair?!
+Dialogue: 0,0:19:03.30,0:19:03.79,Default,,0,0,0,,Aah!
+Dialogue: 0,0:19:03.95,0:19:07.29,Default,,0,0,0,,And now, mortals, you will all... oh...
+Dialogue: 0,0:19:07.43,0:19:08.23,Default,,0,0,0,,... shiny...
+Dialogue: 0,0:19:08.31,0:19:09.42,Default,,0,0,0,,shiny!
+Dialogue: 0,0:19:10.14,0:19:11.09,Default,,0,0,0,,Ew!
+Dialogue: 0,0:19:12.01,0:19:14.65,Default,,0,0,0,,Where was I? You, you will all...
+Dialogue: 0,0:19:14.80,0:19:16.55,Default,,0,0,0,,uh, you will all...
+Dialogue: 0,0:19:16.63,0:19:17.98,Default,,0,0,0,,Keep him busy.\N I got an idea.
+Dialogue: 0,0:19:18.06,0:19:21.07,Default,,0,0,0,,You promise your idea isn't "I bet I\Ncan get away if Fang keeps him busy?"
+Dialogue: 0,0:19:21.15,0:19:21.81,Default,,0,0,0,,Promise.
+Dialogue: 0,0:19:21.89,0:19:23.13,Default,,0,0,0,,You will all...
+Dialogue: 0,0:19:23.79,0:19:24.50,Default,,0,0,0,,-Swell up?\N-No!
+Dialogue: 0,0:19:24.57,0:19:25.67,Default,,0,0,0,,-Chop firewood?\N-No!
+Dialogue: 0,0:19:25.75,0:19:26.92,Default,,0,0,0,,Train circus animals.
+Dialogue: 0,0:19:27.00,0:19:28.63,Default,,0,0,0,,"Circus animals?"
+Dialogue: 0,0:19:29.34,0:19:29.71,Default,,0,0,0,,No.
+Dialogue: 0,0:19:29.79,0:19:31.81,Default,,0,0,0,,Oh, Quozmir!
+Dialogue: 0,0:19:32.10,0:19:33.36,Default,,0,0,0,,Look what I have for you!
+Dialogue: 0,0:19:33.53,0:19:35.10,Default,,0,0,0,,Shiny things!
+Dialogue: 0,0:19:35.87,0:19:38.62,Default,,0,0,0,,Ooh... shiny!
+Dialogue: 0,0:19:39.02,0:19:40.54,Default,,0,0,0,,Shiny.
+Dialogue: 0,0:19:41.20,0:19:45.59,Default,,0,0,0,,Dave uses the souvenirs his parents\Nsent to create a trail of shiny objects,
+Dialogue: 0,0:19:45.79,0:19:47.35,Default,,0,0,0,,leading Quozmir back to...
+Dialogue: 0,0:19:47.43,0:19:50.72,Default,,0,0,0,,...the hole from whence\Nhe originally emerged!
+Dialogue: 0,0:19:51.16,0:19:52.52,Default,,0,0,0,,Here, Quozmir...
+Dialogue: 0,0:19:52.60,0:19:54.80,Default,,0,0,0,,here, Quozzy, Quozzy, Quozzy.
+Dialogue: 0,0:19:55.00,0:19:56.37,Default,,0,0,0,,Shiny!
+Dialogue: 0,0:19:56.73,0:19:57.15,Default,,0,0,0,,Uh-oh!
+Dialogue: 0,0:19:57.22,0:19:58.63,Default,,0,0,0,,I'm all out of shiny things!
+Dialogue: 0,0:19:58.91,0:20:00.11,Default,,0,0,0,,Not quite!
+Dialogue: 0,0:20:01.96,0:20:03.33,Default,,0,0,0,,Not my garglepipes!
+Dialogue: 0,0:20:04.39,0:20:05.37,Default,,0,0,0,,Ooh!
+Dialogue: 0,0:20:05.60,0:20:08.85,Default,,0,0,0,,Shiny!
+Dialogue: 0,0:20:14.04,0:20:17.59,Default,,0,0,0,,Lucky thing I keep a large supply of cement\Nhandy in case we have to pour a sidewalk
+Dialogue: 0,0:20:17.67,0:20:20.43,Default,,0,0,0,,or trap an ancient evil\Nthingy in his subterranean tomb.
+Dialogue: 0,0:20:21.32,0:20:24.16,Default,,0,0,0,,You cannot keep Quozmir\Ntrapped forever!
+Dialogue: 0,0:20:24.31,0:20:25.74,Default,,0,0,0,,I will return!
+Dialogue: 0,0:20:25.94,0:20:28.69,Default,,0,0,0,,And when I do, I will...
+Dialogue: 0,0:20:29.31,0:20:34.51,Default,,0,0,0,,uh... bake a pie,\Ninvent the Dewey Decimal System?
+Dialogue: 0,0:20:34.99,0:20:35.83,Default,,0,0,0,,I know...
+Dialogue: 0,0:20:36.20,0:20:38.64,Default,,0,0,0,,I will train circus animals!
+Dialogue: 0,0:20:40.05,0:20:41.24,Default,,0,0,0,,Bravo!
+Dialogue: 0,0:20:41.62,0:20:44.18,Default,,0,0,0,,Well, now that you've\Nnearly wrecked Udrogoth,
+Dialogue: 0,0:20:44.35,0:20:47.52,Default,,0,0,0,,I hope I can count on you two\Nto behave like civilized barbarians.
+Dialogue: 0,0:20:47.60,0:20:48.58,Default,,0,0,0,,You bet, Uncle Oswidge.
+Dialogue: 0,0:20:48.66,0:20:50.71,Default,,0,0,0,,We'll never have another\Nchildish fight like that again.
+Dialogue: 0,0:20:51.05,0:20:51.78,Default,,0,0,0,,Yes we will!
+Dialogue: 0,0:20:51.86,0:20:52.42,Default,,0,0,0,,Nuh-uh!
+Dialogue: 0,0:20:52.50,0:20:52.91,Default,,0,0,0,,Yuh-huh!
+Dialogue: 0,0:20:52.99,0:20:53.58,Default,,0,0,0,,Nuh-uh!
+Dialogue: 0,0:20:53.67,0:20:54.30,Default,,0,0,0,,Yuh-huh!
+Dialogue: 0,0:20:54.37,0:20:55.20,Default,,0,0,0,,And meanwhile...
+Dialogue: 0,0:20:58.20,0:21:01.75,Default,,0,0,0,,... you know, we really will have\Nto tell that litter box story someday.
+Dialogue: 0,0:21:01.96,0:21:03.10,Default,,0,0,0,,Oh well, the end.
